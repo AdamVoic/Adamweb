@@ -1,0 +1,6 @@
+{
+  "name": "Adomo Studija – Interneto svetainių kūrimas",
+  "description": "Profesionalus interneto svetainių kūrimas Lietuvos verslams: individualus dizainas, programavimas, SEO optimizacija ir paleidimas Cloudflare platformoje.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

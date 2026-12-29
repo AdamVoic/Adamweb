@@ -1,0 +1,156 @@
+Sukurk premium lygio profesionalią interneto svetainių kūrėjo portfolio svetainę lietuvių kalba.
+
+Svetainės tikslas – pristatyti mano kuriamas interneto svetaines, paslaugas ir įtikinti Lietuvos verslus užsisakyti svetainę.
+
+DIZAINAS
+
+Sukurk modernios skaitmeninės agentūros stilių.
+Tamsus grafito fonas, balta tipografija, elektrinės mėlynos arba violetinės spalvos akcentai.
+Elegantiškos animacijos, didelės antraštės, profesionalūs tarpai.
+Pirmame ekrane naudok tikrą interaktyvią 3D sceną su Three.js.
+Sukurk 3D kompiuterio ekraną, kuriame keičiasi mano svetainių projektų peržiūros.
+Leisk modelį švelniai pasukti pele.
+
+PAGRINDINIS EKRANAS
+
+Antraštė
+„Kuriu interneto svetaines, kurios padeda verslui augti“
+
+Paantraštė
+„Individualus dizainas, modernios technologijos ir profesionalus svetainės paleidimas jūsų verslui.“
+
+Mygtukai
+„Peržiūrėti darbus“
+„Susisiekti“
+
+DARBŲ PORTFOLIO
+
+Sukurk didelę projektų galeriją su svetainių peržiūromis kompiuterio ir telefono rėmeliuose.
+
+Pradiniai demonstraciniai projektai
+- Teksaka autoservisas
+- Deikara autoservisas
+- Juliaus autodirbtuvės
+- Daisy šunų kirpykla
+- Gero masažo namai
+
+Kiekvienam projektui numatyk
+- Projekto pavadinimą
+- Veiklos kategoriją
+- Svetainės ekrano nuotrauką
+- Trumpą aprašymą
+- Mygtuką „Peržiūrėti projektą“
+- Mygtuką „Atidaryti svetainę“
+
+Projektų nuorodas ir nuotraukas laikyk atskirame lengvai redaguojamame duomenų faile. Jei tikros nuorodos nepateiktos, jų neišgalvok. Projektus, kurie dar nėra užsakyti klientų, pažymėk kaip demonstracinius prototipus.
+
+PASLAUGOS
+
+Pristatyk
+- Individualų svetainės dizainą
+- Programavimą
+- Mobiliosios versijos kūrimą
+- SEO optimizaciją
+- Google Analytics prijungimą
+- Google Search Console prijungimą
+- Cloudflare talpinimą
+- Esamų svetainių atnaujinimą
+- Angliškos versijos sukūrimą
+
+Sukurk interaktyvias paslaugų korteles su subtiliais 3D elementais.
+
+DARBO EIGA
+
+1. Aptariame jūsų verslą.
+2. Paruošiu svetainės prototipą.
+3. Suderiname dizainą ir funkcijas.
+4. Sukuriu ir patikrinu svetainę.
+5. Paleidžiu svetainę jūsų domene.
+
+Paaiškink, kad įprastą svetainę galima paruošti maždaug per savaitę nuo informacijos suderinimo.
+
+KAINOS
+
+Sukurk tris redaguojamus paslaugų paketus.
+Kainą palik „Individualus pasiūlymas“.
+Nenaudok išgalvotų nuolaidų.
+
+APIE MANE
+
+Sukurk profesionalų pristatymą apie svetainių kūrimą Lietuvos verslams.
+Vardą, nuotrauką, telefono numerį ir el. paštą palik lengvai pakeičiamus.
+Nekurk išgalvotų sertifikatų, klientų ar atsiliepimų.
+
+KONTAKTAI
+
+Sukurk kontaktų skiltį su telefono, el. pašto ir užklausos mygtukais.
+Kontaktinius duomenis laikyk viename konfigūracijos faile.
+Jei nėra serverio, forma turi paruošti laišką siuntimui per mailto.
+
+TECHNINIAI REIKALAVIMAI
+
+React + TypeScript + Vite + npm.
+Sukurk responsive dizainą telefonams, planšetėms ir kompiuteriams.
+Visi mygtukai ir navigacija turi veikti.
+Pridėk favicon, SEO metaduomenis ir pasirenkamą Google Analytics integraciją su sutikimu.
+Optimizuok nuotraukas ir 3D scenas greitam veikimui.
+Numatyk statinį atsarginį vaizdą, jei WebGL nepalaikomas.
+
+CLOUDFLARE
+
+Paruošk projektą GitHub ir Cloudflare Workers publikavimui.
+Sukurk package.json, package-lock.json, .gitignore ir wrangler.jsonc.
+
+wrangler.jsonc:
+{
+  "name": "web-portfolio",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
+
+Build command: npm run build
+Deploy command: npx wrangler deploy
+
+Nenaudok bun.lock.
+Neįkelk node_modules ar dist į GitHub.
+Patikrink npm install ir npm run build, jei aplinka leidžia.
+
+Sukurk visą veikiančią svetainę su išbaigtu dizainu ir projekto failais.
+
+Generate five separate realistic fictional business owner portraits for a website portfolio design demonstration.
+
+Portrait 1: Lithuanian male automotive workshop owner, around 42 years old, dark navy work jacket, softly blurred modern workshop background.
+
+Portrait 2: Lithuanian female beauty salon owner, around 35 years old, elegant beige blazer, softly blurred contemporary salon background.
+
+Portrait 3: Lithuanian male business manager, around 45 years old, charcoal casual business shirt, bright modern office background.
+
+Portrait 4: Lithuanian female spa studio owner, around 39 years old, understated cream outfit, warm minimalist spa interior.
+
+Portrait 5: Lithuanian male small business owner, around 32 years old, smart casual dark sweater, modern office background.
+
+Natural window lighting, realistic skin texture, professional editorial photography, relaxed natural expressions, 1:1 square composition, centered face, suitable for circular avatars.
+
+All people must be fictional and must not resemble identifiable real individuals. No text, no logos, no watermarks.
+
+Pridėk prie mano portfolio svetainės profesionalią atsiliepimų skiltį „Klientų patirtys“.
+
+Naudok pateiktus penkis demonstracinius atsiliepimus ir sugeneruotus portretus.
+
+Dizainas:
+- Modernios elegantiškos kortelės.
+- Apvalios portretų nuotraukos.
+- Vardas ir verslo veiklos kategorija.
+- Atsiliepimo tekstas.
+- Sklandus horizontalus slankiklis.
+- Mobiliesiems pritaikytas dizainas.
+- Subtilios animacijos.
+- Suderinamumas su esama svetainės spalvų palete.
+
+Aiškiai pažymėk skiltį „Demonstraciniai atsiliepimai“.
+Portretus naudok kaip fiktyvius avatarus.
+Atsiliepimus laikyk atskirame data/testimonials.ts faile, kad vėliau galėčiau pakeisti tikrais klientų atsiliepimais ir jų patvirtintomis nuotraukomis.
+Nenaudok demonstracinių atsiliepimų kaip tikrų Google Reviews ar SEO struktūrinių duomenų.

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="asGrad" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5B8CFF" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0B0F1A" />
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="url(#asGrad)" stroke-opacity="0.45" stroke-width="2.5" />
+  <!-- Bold high-contrast geometric A legible at 16x16 and 32x32 -->
+  <path d="M32 11L52 51H41.5L32 30.5L22.5 51H12L32 11Z" fill="#F5F7FF" />
+  <path d="M23.5 39H40.5L36.5 47H27.5L23.5 39Z" fill="url(#asGrad)" />
+</svg>
